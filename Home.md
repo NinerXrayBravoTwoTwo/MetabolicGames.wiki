@@ -13,6 +13,7 @@ Note as well that very small bucket sizes will result in the software trying to 
 
 
 An example of one such table is as follows.  Glucose and GKI tables are also created:
+
 Title:, BK- 60.87 day interval with 1265 samples in 574 days
 ,,10/22/2020-5/7/2022,1.75,1.206,2.549,0.133,53537369959788.6,-65844404685901.1406,0.161,0.401,11.0
 index,Interpolations,name,meanX,minX,maxX,Qx,Qy,slope,Qx2,sqrt(Qx2),N
